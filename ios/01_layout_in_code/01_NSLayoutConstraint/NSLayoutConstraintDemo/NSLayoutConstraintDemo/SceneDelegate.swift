@@ -21,11 +21,11 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         // create window
         let window = UIWindow(windowScene: windowScene)
         
-        // set controllers
-        
+        // create controllers
         let rootViewController = ViewController()
         let navigationController = UINavigationController(rootViewController: rootViewController)
         
+        // and connect with window
         window.rootViewController = navigationController
         self.window = window
         window.makeKeyAndVisible()
